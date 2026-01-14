@@ -1,0 +1,100 @@
+/* ----- Basic Reset ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#calculator {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#calculator h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: "Roboto Slab", serif;
+    color: #2d947a;
+    text-decoration: none; /* Removed underline for cleaner look */
+    border-bottom: 2px solid #00ffbf;
+    padding-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 700;
+    font-family: "Roboto Slab", serif;
+    font-size: 14px;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #00ffbf;
+}
+
+/* Result box contrast improved */
+#result {
+    background-color: #2d947a;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: default;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.btn-group button {
+    width: 30%;
+    padding: 15px 0;
+    border: none;
+    background-color: #00ffbf;
+    color: #000;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-group button:hover {
+    background-color: #000;
+    color: #00ffbf;
+    transform: translateY(-2px);
+}
+
+.btn-group .clear-btn {
+    background-color: #ff4d4d;
+    color: white;
+}
+
+.btn-group .clear-btn:hover {
+    background-color: #cc0000;
+    color: white;
+}
